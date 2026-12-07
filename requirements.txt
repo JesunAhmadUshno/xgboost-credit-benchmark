@@ -2,7 +2,7 @@
 # matches the sibling mlops-evidence-lab pins, under which the
 # subject's published champion figures were reproduced exactly.
 numpy==2.5.4
-pandas==3.1.1
+pandas==3.1.2
 scikit-learn==1.9.1
 scipy==1.18.1
 xlrd==2.0.2
